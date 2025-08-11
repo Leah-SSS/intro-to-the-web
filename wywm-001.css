@@ -1,0 +1,138 @@
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    width: 80%;
+    background-color: bisque;
+    transition: background-color 1s;
+    margin: auto;
+}
+
+.container:hover {
+    background-color:aqua;
+}
+
+.items {
+    background-color: grey;
+}
+
+div > .title {
+    width: 80%;
+    text-align: center;
+    margin: auto;
+
+}
+
+.illustration {
+    width: 80%;
+    margin: auto;
+}
+
+.tom_jerry {
+    height: 20em;
+    width: 50%;
+}
+
+
+
+/* top ribbon */
+.box-top-ribbon {
+    width: 80%;
+    display: flex;
+    justify-content: space-around;
+    margin: auto;
+    margin-bottom: 10px;
+}
+
+.box-top-part {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+
+
+}
+
+#poke-search, #poke-sprite {
+    margin:auto;
+    padding: 0;
+    display: flex;
+    align-items: center;
+}
+
+#poke-sprite {
+    background-color: bisque;
+}
+
+/* pokemon box parameters */
+.poke-box {
+    width: 80%;
+    display: flex;
+    justify-content: space-around;
+    margin: auto
+}
+
+.poke-left-infos {
+    width: 50%;
+    background-color: rgba(255,0,0,0.3);
+    padding: 2%;
+}
+
+/* pokedex left top */
+.pokedex-top-buttons {
+    display: flex;
+    justify-content: space-around;
+    height: 10%;
+    padding-bottom: 0;
+}
+
+h4 {
+    margin: 2%;
+    border: none;
+    border-bottom: 2px solid black;;
+}
+
+.pokedex-bottom-description > p {
+    margin: 0;
+    padding: 0 1% 0 5%;
+}
+
+/* pokemon left bottom */
+.pokedex-bottom-description {
+    background-color: rgba(0,0,255,0.3);
+    height: 80%;
+    padding-top: 0;
+}
+.pokedex-b {
+    height: 20px;
+    width: 25%;
+    font-weight: bold;
+}
+
+.poke-right-images {
+    width: 50%;
+    background-color: rgba(0,0,0,0.3);
+    padding: 2%;
+}
+
+/* pokemon image */
+.poke-img {
+    display: flex;
+    width: 50%;
+    height: auto;
+    margin: auto;
+    padding: 0;
+    justify-content: center;
+    align-items: center;
+}
+
+
+#poke-search {
+    margin: auto;
+}
+
+#poke-sprite {
+    height: 30px;
+    width: 30px;
+}

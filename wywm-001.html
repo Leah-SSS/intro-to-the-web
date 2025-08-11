@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Document Title</title>
+        <link rel="stylesheet" href="wywm-001.css">
+    </head>
+    
+    <body>
+        <div class="container">
+            <div class="items">
+                <div class="title">
+                    <h1> PokeDex ~ Light </h1>
+                    <p> Made with help of the <a href="https://pokeapi.co/"> Pokemon API!</a>.</p>
+                </div>
+                <div class="options">
+                    <div class="box-top-ribbon">
+                        <div id="box-top-part"> 
+                            <button id="start"> Start Event </button>
+                        </div>
+                        <div id="box-top-part">
+                            <select name="pokeSearch" id="poke-search">
+                                <option>  Choose-Your-Pokemon!  </option>
+                            </select>
+                            <img id="poke-sprite" src="https://archives.bulbagarden.net/media/upload/9/9e/Ghost_I.png" alt="pokemon-sprite">
+                        </div>
+                    </div>
+                    <div class="poke-box">
+                        <div class="poke-left-infos">
+                            <div class="pokedex-top-buttons">
+                                <button class="pokedex-b" id="but-ray"> Rayquaza </button>
+                                <button class="pokedex-b" id="but-groud"> Groudon </button>
+                                <button class="pokedex-b" id="but-kyo"> Kyogre</button>
+                            </div>
+                            <div class="pokedex-bottom-description">
+                                <h4> Name </h4>
+                                <p id="name"> Pokemon </p>
+                                <h4> Typing </h4>
+                                <p id="typing"> Normal </p>
+                                <h4> Ability </h4>
+                                <p id ="ability"> Weather Trio </p>
+                            </div>
+                        </div>
+                        <div class="poke-right-images">
+                            <img class="poke-img" id="img-r" src="https://archives.bulbagarden.net/media/upload/d/de/0384Rayquaza-Mega.png" alt="pokemon-splash-art">
+                            <img class="poke-img" style="display:none" id="img-g" src="https://archives.bulbagarden.net/media/upload/e/e5/0383Groudon-Primal.png" alt="pokemon-splash-art">
+                            <img class="poke-img" style="display:none" id="img-k" src="https://archives.bulbagarden.net/media/upload/9/9a/0382Kyogre-Primal.png" alt="pokemon-splash-art">
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+        <script src="wywm-api-001.js"></script>
+        <script src="wywm-api-002.js"></script>
+        <script src="wywm-poke-001.js"></script>
+    </body>
+</html>
